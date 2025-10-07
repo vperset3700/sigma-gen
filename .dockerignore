@@ -1,0 +1,32 @@
+# Ignorer les caches Python uniquement dans le dossier backend
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/**/*.pyo
+
+# Environnement virtuel Python (au cas où il est local)
+backend/.venv/
+backend/venv/
+backend/env/
+
+# Fichiers temporaires Python
+backend/*.log
+backend/*.tmp
+backend/*.bak
+
+# Dépendances frontend
+frontend/node_modules/
+
+# Build frontend local (si jamais tu buildes à la main)
+frontend/build/
+
+# Fichiers système inutiles
+.DS_Store
+Thumbs.db
+
+# Fichiers d'IDE et outils de dev
+.idea/
+.vscode/
+
+# Git
+.git/
+.gitignore

@@ -1,0 +1,14 @@
+# requirements.txt
+
+# Main packages
+pandas
+fastapi 
+uvicorn 
+python-multipart
+python-pptx
+aiofiles
+openai
+markdown
+sigma-cli
+httpx  # For async HTTP requests
+

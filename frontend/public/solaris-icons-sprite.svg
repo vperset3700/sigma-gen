@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<symbol fill="currentColor" viewBox="0 0 1000 1000" id="copy"><path d="M600 125H125v500c0 55.2 44.8 100 100 100h25V225h450c0-55.2-44.8-100-100-100Z"/><path d="M775 275H300v500c0 55.2 44.8 100 100 100h475V375c0-55.2-44.8-100-100-100Z"/></symbol>
+<symbol fill="currentColor" viewBox="0 0 1000 1000" id="send"><path d="M900 500 100 100l94.118 352.941L688.235 500l-494.117 47.059L100 900z"/></symbol>
+</svg>
